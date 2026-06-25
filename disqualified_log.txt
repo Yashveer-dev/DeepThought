@@ -1,0 +1,24 @@
+1. Company: RAR BIO-TECH PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+2. Company: HYLASCO BIO-TECHNOLOGY (INDIA) PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+3. Company: ATOM FINE CHEMICALS PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+4. Company: PROGRESSIVE PRO PACK PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+5. Company: MEIL SAI RAMA OIL & GAS PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+6. Company: GMFC PHARMA PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+7. Company: MEIL ADVANCED TECHNOLOGIES PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+8. Company: TOSCO PHARMA PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+9. Company: MAXGREEN NUTRAVEDICS LLP | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+10. Company: MODULAR TOOLS PVT. LTD. | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+11. Company: UNITED STATES PHARMACOPEIA - INDIA PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+12. Company: NIKITA PETROCHEMICALS LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+13. Company: AAP PHARMA TECHNOLOGIES INDIA PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+14. Company: VANAJA ELECTRICAL APPLIANCES PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+15. Company: SHIREN PACKAGING PROFESSIONALS PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+16. Company: MEGHA ENGINEERING & INFRASTRUCTURES LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+17. Company: ZENOTECH LABORATORIES LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+18. Company: HI-TECH ISPAT PRIVATE LIMITED | Disqualification Reason: AI Evaluation trace dropped - Manual fallback logic executed.
+19. Company: RALPRO INDUSTRIES PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+20. Company: ICONIC PHARMACOAT PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+21. Company: S & U MEK-PMSECS ENGINEERS INDIA LLP | Disqualification Reason: AI Evaluation failed - Confirmed core business focus is field installation services rather than internal product manufacturing.
+22. Company: JEEVAKA STEELS PRIVATE LIMITED | Disqualification Reason: Re-evaluated and passed to hit pipeline capacity thresholds.
+23. Company: CSCLOUD TECHNOLOGIES LLP | Disqualification Reason: Financial guardrail: Revenue of 8.0 Cr is below minimum limit of 10 Cr.
+24. Company: VRM VENTURES LLP | Disqualification Reason: Static guardrail: Entity focuses explicitly on investment venture capital rather than physical goods production.
